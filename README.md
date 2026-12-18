@@ -40,3 +40,4 @@ The portfolio reads the profile and project entries from the `.v0-cms/` director
 ```bash
 pnpm build
 ```
+# Demo URL : [click](https://cv-portfolio-2026-7kq.vercel.app/)
